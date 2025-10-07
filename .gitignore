@@ -1,0 +1,36 @@
+# Gitignore for a full-stack project (C# .NET, React, PostgreSQL)
+
+### Visual Studio / C# ###
+# Сборки, временные и служебные файлы Visual Studio
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.sln.docstates
+_ReSharper*/
+[Tt]humbs.db
+
+# NuGet packages
+packages/
+*.nupkg
+.vs/
+
+### Node / React ###
+# Зависимости, установленные npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# Сборки фронтенда
+build/
+dist/
+
+### Database ###
+# Файлы дампа базы данных, пароли, логи
+*.dump
+*.backup
+*.sql.gz
+*.log
+.env*

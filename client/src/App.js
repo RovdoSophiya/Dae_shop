@@ -1,0 +1,75 @@
+/*
+ * Copyright 2025 [Sophiya]
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+import React from "react";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import Header from "../src/assets/pages/_components/header/header";
+import Main from "../src/assets/pages/mainPage/mainPage";
+import Footer from "./assets/pages/_components/footer/footer";
+import Login from "./assets/pages/loginPage/loginPage";
+import Client from "./assets/pages/clientPage/clientPage";
+import Courier from "./assets/pages/couirerPage/courierPage";
+import CourierAvailDeliveries from "./assets/pages/couirerPage/courierAvailableDeliveriesPage";
+import CourierCurrentDeliveries from "./assets/pages/couirerPage/courierCurrentDeliveries";
+import CourierOrderHistory from "./assets/pages/couirerPage/courierOrderHistory";
+import ReviewPage from "./assets/pages/reviewPage/reviewPage";
+import Registration from "./assets/pages/registrationPage/registrationPage";
+import Event from "./assets/pages/eventsPage/eventsPage";
+import DishPage from "./assets/pages/dishPage/dishPage";
+import CartPage from "./assets/pages/clientPage/cartPage";
+import OrderHistory from "./assets/pages/clientPage/orderHistory";
+import EventHistory from "./assets/pages/clientPage/clientEvent";
+import ReviewOrder from "./assets/pages/clientPage/clientReview";
+import ClientCurrentDeliveries from "./assets/pages/clientPage/clientCurrent";
+import "./App.css";
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Main />} />
+        <Route path="/event" element={<Event />} />
+        <Route path="/reviews" element={<ReviewPage />} />
+        <Route path="/dishes" element={<DishPage />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/registration" element={<Registration />} />
+        <Route path="/client" element={<Client />} />
+        <Route path="/courier" element={<Courier />} />
+        <Route
+          path="/courier/availableDeliveries"
+          element={<CourierAvailDeliveries />}
+        />
+        <Route
+          path="/courier/currentDeliveries"
+          element={<CourierCurrentDeliveries />}
+        />
+        <Route
+          path="/courier/deliveryHistory"
+          element={<CourierOrderHistory />}
+        />
+        <Route path="/cart" element={<CartPage />} />
+        <Route path="/client/orderHistory" element={<OrderHistory />} />
+        <Route path="/client/eventHistory" element={<EventHistory />} />
+        <Route path="/client/current" element={<ClientCurrentDeliveries />} />
+        <Route path="/client/addReview" element={<ReviewOrder />} />
+      </Routes>
+      <Footer></Footer>
+    </BrowserRouter>
+  );
+}
+
+export default App;
